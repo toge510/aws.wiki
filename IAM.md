@@ -1,4 +1,4 @@
-## IAM（Identity and Access Management）
+IAM（Identity and Access Management）
 
 * AWSリソースへのアクセスを安全に管理するためのウェブサービス
 * IAMを使用すると、ユーザーがアクセスできるAWSのリソースを制御するアクセス許可を集中管理できる
