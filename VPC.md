@@ -74,3 +74,26 @@
 
 ## VPCなどの作成
 
+リソースマップ
+
+![image](https://github.com/toge510/aws/assets/38236031/916d5373-c5f1-4c5a-95df-aab5edc69abb)
+
+パブリックサブネットに関連付けられたルートテーブル
+
+![image](https://github.com/toge510/aws/assets/38236031/f0b2819f-36bd-4421-8fc9-a0a08615f462)
+
+プライベートサブネットに関連付けられたルートテーブル
+
+![image](https://github.com/toge510/aws/assets/38236031/65be5442-60f2-4032-a77c-03ab9194223e)
+
+メインルートテーブル
+
+![image](https://github.com/toge510/aws/assets/38236031/ef66989a-4339-49df-8597-1bb0b2825b97)
+
+NATゲートウェイ
+
+![image](https://github.com/toge510/aws/assets/38236031/21cc0673-3eb0-47a8-b5c0-5c5a3082773e)
+
+ElasticIP
+
+![image](https://github.com/toge510/aws/assets/38236031/604d74b3-c851-45b8-81ee-b9749ae92335)
