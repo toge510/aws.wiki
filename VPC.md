@@ -94,6 +94,10 @@
 
 ![image](https://github.com/toge510/aws/assets/38236031/ef66989a-4339-49df-8597-1bb0b2825b97)
 
+インターネットゲートウェイ
+
+![image](https://github.com/toge510/aws/assets/38236031/1f4fd729-c189-4088-bd39-3ebcecbed03a)
+
 NATゲートウェイ
 
 ![image](https://github.com/toge510/aws/assets/38236031/21cc0673-3eb0-47a8-b5c0-5c5a3082773e)
