@@ -78,6 +78,10 @@
 
 ![image](https://github.com/toge510/aws/assets/38236031/916d5373-c5f1-4c5a-95df-aab5edc69abb)
 
+サブネット
+
+![image](https://github.com/toge510/aws/assets/38236031/9c48be5a-9257-4f3d-99bf-6c7e1fb669c0)
+
 パブリックサブネットに関連付けられたルートテーブル
 
 ![image](https://github.com/toge510/aws/assets/38236031/f0b2819f-36bd-4421-8fc9-a0a08615f462)
