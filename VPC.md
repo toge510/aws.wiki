@@ -122,3 +122,10 @@ ElasticIP
 * VPCエンドポイントを使用すると、インターネットを介さずに、VPC内からVPC外部のS3などのサービスにアクセスすることができる。
 * ゲートウェイエンドポイントを作成して、プライベートサブネット内のEC2インスタンスから同じリージョンのVPC外のS3へアクセスが可能となる。
 * `aws s3 ls --region ap-northeast-1`
+
+## ピアリング接続
+
+* A VPC peering connection is a networking connection between two VPCs that enables you to route traffic between them privately. 
+* Instances in either VPC can communicate with each other as if they are within the same network. 
+* You can create a VPC peering connection between your own VPCs, with a VPC in another AWS account, or with a VPC in a different AWS Region.
+* 別のVPC間との通信が可能（別アカウント、別リージョン）
