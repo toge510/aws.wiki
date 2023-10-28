@@ -129,3 +129,7 @@ ElasticIP
 * Instances in either VPC can communicate with each other as if they are within the same network. 
 * You can create a VPC peering connection between your own VPCs, with a VPC in another AWS account, or with a VPC in a different AWS Region.
 * 別のVPC間との通信が可能（別アカウント、別リージョン）
+
+## Transit gateway
+
+* A transit gateway (TGW) is a network transit **hub** that **interconnects** attachments (VPCs and VPNs) within the same AWS account or across AWS accounts.
