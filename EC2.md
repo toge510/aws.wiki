@@ -2,5 +2,22 @@
 * 仮想サーバーを提供するサービス
 * OSからCPU、メモリ、ストレージなどの構成を選択して、仮想サーバーを起動できる。
 
+### ユーザーデータ
 
+Amazon EC2 でインスタンスを起動するとき、起動後にそのインスタンスに**ユーザーデータ**を渡し、一般的な自動設定タスクを実行したり、スクリプトを実行できる。
 
+2 つのタイプのユーザーデータ
+
+* シェルスクリプト
+* cloud-init ディレクティブ
+
+注意メモ
+
+* 最初の起動サイクル中にのみ実行
+* スクリプトはルートユーザーとして実行。そのため、スクリプトでは sudoコマンドを使用しない。作成したファイルはすべてルートユーザーの所有になる。
+* ユーザーデータスクリプトを処理すると、`/var/lib/cloud/instances/instance-id/` にコピーされ、実行される。
+* 出力ログ：`/var/log/cloud-init-output.log`
+
+_References_
+
+* [Run commands on your Linux instance at launch](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/user-data.html)
