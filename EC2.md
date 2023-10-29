@@ -21,3 +21,8 @@ Amazon EC2 でインスタンスを起動するとき、起動後にそのイン
 _References_
 
 * [Run commands on your Linux instance at launch](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/user-data.html)
+
+### 起動テンプレート Launch Templates
+
+* 起動テンプレートを使用すると、後で再利用、共有、起動が可能な保存済みインスタンス設定を作成できる。
+* テンプレートには複数のバージョンを含めることができる。
