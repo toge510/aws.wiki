@@ -133,3 +133,8 @@ ElasticIP
 ## Transit gateway
 
 * A transit gateway (TGW) is a network transit **hub** that **interconnects** attachments (VPCs and VPNs) within the same AWS account or across AWS accounts.
+
+## フローログ
+
+* PC のネットワークインターフェイスとの間で行き来する IP トラフィックに関する情報をキャプチャできるようにする機能。
+* フローログデータは、Amazon CloudWatch Logs、Amazon S3、または Amazon Kinesis Data Firehose に発行可能。
