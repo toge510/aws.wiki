@@ -74,3 +74,10 @@ _References_
   * ブロックストレージ（EBS,インスタンスストア）
   * オブジェクトストレージ（S3）
   * ファイルストレージ（EFS）
+
+### ENI (Elastic Network Interface)
+
+* 仮想ネットワークカードを表す VPC 内の論理ネットワーキングコンポーネント。
+* EC2インスタンスにアタッチされる。
+* IP addressが割り当てられる。
+* Elastic Fabric Adapter (EFA) は、High Performance Computing (HPC) と機械学習アプリケーションを高速化するために Amazon EC2 インスタンスにアタッチできるネットワークデバイス。
