@@ -1,1 +1,1 @@
-Welcome to the aws wiki!
+[AWS Document](https://docs.aws.amazon.com/ja_jp/)
