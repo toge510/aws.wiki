@@ -81,3 +81,7 @@ _References_
 * EC2インスタンスにアタッチされる。
 * IP addressが割り当てられる。
 * Elastic Fabric Adapter (EFA) は、High Performance Computing (HPC) と機械学習アプリケーションを高速化するために Amazon EC2 インスタンスにアタッチできるネットワークデバイス。
+
+### プレイスメントグループ
+
+* 複数のEC2を論理的にまとめる仕組み（冗長性向上、ネットワーク性能向上）
