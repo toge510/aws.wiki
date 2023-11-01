@@ -74,3 +74,4 @@ IAM Identity Centerを使用するとどうなるか？
     * account: B
       * user: toge
 
+* [参考記事：Zenn、AWS IAM Identity CenterでIAMアカウントを統一する](https://zenn.dev/yaasita/articles/aa48bfa06b9a53)
