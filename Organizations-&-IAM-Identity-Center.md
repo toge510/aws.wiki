@@ -74,4 +74,5 @@ IAM Identity Centerを使用するとどうなるか？
     * account: B
       * user: toge
 
-* [参考記事：Zenn、AWS IAM Identity CenterでIAMアカウントを統一する](https://zenn.dev/yaasita/articles/aa48bfa06b9a53)
+* [参考記事：Zenn, AWS IAM Identity CenterでIAMアカウントを統一する](https://zenn.dev/yaasita/articles/aa48bfa06b9a53)
+* [参考記事：STORES Product Blog, AWS Organizations & IAM Identity Center利用をオススメしてみる(AWS Organizations活用のリアル補足)](https://product.st.inc/entry/2022/12/23/102300)
