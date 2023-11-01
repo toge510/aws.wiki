@@ -70,9 +70,37 @@ IAM Identity Centerを使用するとどうなるか？
 * **Identity Center**
   * **user: toge**
     * account: A
-      * user: toge
     * account: B
-      * user: toge
 
 * [参考記事：Zenn, AWS IAM Identity CenterでIAMアカウントを統一する](https://zenn.dev/yaasita/articles/aa48bfa06b9a53)
 * [参考記事：STORES Product Blog, AWS Organizations & IAM Identity Center利用をオススメしてみる(AWS Organizations活用のリアル補足)](https://product.st.inc/entry/2022/12/23/102300)
+
+## IAM Identity Centerの設定（例）
+
+* [はじめに](https://docs.aws.amazon.com/ja_jp/singlesignon/latest/userguide/getting-started.html)
+
+### IAM ID Centerの有効化
+
+### IDソースの選択、ユーザーとグループの作成
+
+* IAM Identity Center のアイデンティティソースは、ユーザーとグループの管理場所を定義する。
+* Identity Center ディレクトリがデフォルトの ID ソースとして自動的に設定される。ここでユーザーとグループを作成し、AWS アカウント自分とアプリケーションへのアクセスレベルを割り当てる。
+
+ペインから、ユーザーとグループを作成。
+
+### 許可セットの作成
+
+2つの許可セットを作成
+
+* AdministratorAccess
+* PowerUserAccess
+
+![image](https://github.com/toge510/aws/assets/38236031/6afbf8d1-7438-490a-8865-0ac6da9704f2)
+
+### ユーザーをアカウントに割り当て、許可セットをアカウントに割り当て
+
+ダッシュボードのアクセスポータルのURLからログインからID centerのユーザーでサインイン。
+
+アカウントと許可セットが表示される。使用したいアカウントのマネージメントコンソールのリンクをクリックできる。
+
+![image](https://github.com/toge510/aws/assets/38236031/166f93c8-4f56-4ebb-b2b0-07a1c3493727)
