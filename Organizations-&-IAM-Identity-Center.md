@@ -66,7 +66,7 @@ IAM Identity Centerを使用するとどうなるか？
 ↓
 
 * **Identity Center**
-  * ** user: toge**
+  * **user: toge**
     * account: A
       * user: toge
     * account: B
