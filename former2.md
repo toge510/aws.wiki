@@ -38,4 +38,3 @@ Go to `localhost`.
 <img width="491" alt="image" src="https://github.com/toge510/aws/assets/38236031/1c2d7181-7257-42f1-af8e-5e1dc321e301">
 
 <img width="528" alt="image" src="https://github.com/toge510/aws/assets/38236031/89cc58a4-eb65-4067-aaa6-e86b98f81eae">
-
