@@ -1,6 +1,6 @@
 [Former2](https://github.com/iann0036/former2) can generate CloudFormation / Terraform / Troposphere templates from your existing AWS resources.
 
-## Generate CloudFormation from the existing AWS EC2 instance.
+## Generate CloudFormation from the existing AWS resources.
 
 ### Start former2
 
@@ -21,12 +21,21 @@ Go to `localhost`.
 
 ### SetUp
 
-#### 1. Introduction
+* Introduction: Install Former2 Helper for Google Chrome.
+* Credentials: Use ReadOnly user in IAM Identity Center.
+  * AccessKeyId
+  * SecretAccessKey
+  * SessionToken
+* Parameters
+* Settings
 
-Install Former2 Helper for Google Chrome.
+#### Generate CloudFormation from the existing AWS EC2 instance
 
-#### 2. Credentials
+* Click EC2 in Dashboard
+* Select `Instances`
+* Check an `instance`, click `Add Selected` and click `Generate`
 
-#### 3.
+<img width="491" alt="image" src="https://github.com/toge510/aws/assets/38236031/1c2d7181-7257-42f1-af8e-5e1dc321e301">
 
-#### 4.
+<img width="528" alt="image" src="https://github.com/toge510/aws/assets/38236031/89cc58a4-eb65-4067-aaa6-e86b98f81eae">
+
