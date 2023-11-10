@@ -7,7 +7,7 @@
 * Security Group
 * Key-Pair
 * EC2
-  * ssh ec2-user@<DNS name>
+  * ssh ec2-user@< DNS name >
   * install nginx
     ```
     sudo amazon-linux-extras install nginx1 -y
