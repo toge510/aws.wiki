@@ -4,7 +4,7 @@
 
 * VPC
   ![resource_map](https://github.com/toge510/aws/assets/38236031/295ba22d-6c33-44c6-a2a2-b0175424a3c1)
-* Security Group
+* Security Group ???????
 * Key-Pair
 * EC2
   * ssh ec2-user@< DNS name >
@@ -19,4 +19,6 @@
   * instance port: 80
 * ELB
   * check with editing `/usr/share/nginx/html/index.html` file.
-
+* Route53
+  * host zone
+  * record
