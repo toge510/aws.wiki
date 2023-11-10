@@ -23,3 +23,4 @@
   * host zone
   * record
   * endpoint: ALB
+  * `nslookup -type=NS toge510test.site`
