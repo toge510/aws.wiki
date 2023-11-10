@@ -22,3 +22,4 @@
 * Route53
   * host zone
   * record
+  * endpoint: ALB
