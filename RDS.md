@@ -2,6 +2,7 @@ Amazon Relational Database Service (Amazon RDS) は、AWS クラウド でリレ
 
 * DBに接続するEC2インスタンスを選択可能。
 * Security Groupは自動で設定される。
+* スナップショット、自動バックアップなど機能あり
 
 ## テスト
 
