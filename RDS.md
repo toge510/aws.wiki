@@ -3,6 +3,7 @@ Amazon Relational Database Service (Amazon RDS) は、AWS クラウド でリレ
 * DBに接続するEC2インスタンスを選択可能。
 * Security Groupは自動で設定される。
 * スナップショット、自動バックアップなど機能あり
+* リードレプリカ： 参照専用のデータベース
 
 ## テスト
 
@@ -54,3 +55,11 @@ insert into account values(1001,"goto");
 insert into account values(1002,"shinji");
 select * from account;
 ```
+
+## リードレプリカ
+
+* 読み取り頻度の高いデータベースのワークロードに対して、単一 DB インスタンスキャパシティーの制約を超えて伸縮自在にスケールアウト可能。
+* リードレプリカをスタンドアロンの DB インスタンスに昇格させることも可能
+
+![](https://d1.awsstatic.com/asset-repository/read-replicas-scaling-disaster-recovery.3b8da7093daeb1e87426225caf49e32efe7ae01a.png)
+
