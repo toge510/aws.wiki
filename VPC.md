@@ -137,6 +137,10 @@ ElasticIP
   例えば、VPC1、VPC2のアタッチメントを作成すると、VPC1,VPC2間で接続が可能。
 * 自動的に、Transite Gateway ルートテーブルが設定される。
 
+## AWS Site-to-Site VPN
+
+https://docs.aws.amazon.com/ja_jp/vpn/latest/s2svpn/VPC_VPN.html
+
 ## フローログ
 
 * PC のネットワークインターフェイスとの間で行き来する IP トラフィックに関する情報をキャプチャできるようにする機能。
