@@ -133,6 +133,9 @@ ElasticIP
 ## Transit gateway
 
 * A transit gateway (TGW) is a network transit **hub** that **interconnects** attachments (VPCs and VPNs) within the same AWS account or across AWS accounts.
+* Transit Gateway 作成 -> Transit Gateway 接続の設定（アタッチメントを作成）. 
+  例えば、VPC1、VPC2のアタッチメントを作成すると、VPC1,VPC2間で接続が可能。
+* 自動的に、Transite Gateway ルートテーブルが設定される。
 
 ## フローログ
 
