@@ -7,3 +7,7 @@ aws ec2 describe-instances \
     --query 'Reservations[*].Instances[*].[Tags[?Key==`Name`]|[0].Value,InstanceId,InstanceType,InstanceLifecycle,HibernationOptions.Configured]' \
     --output text
 ```
+
+```
+aws ec2 describe-instances     --filters Name=instance-state-name,Values=running     --query 'Reservations[*].Instances[*].[Tags[?Key==`Name`]|[0].Value,InstanceId,InstanceType,Placement.AvailabilityZone,PrivateIpAddress,PublicIpAddress,SubnetId,VpcId,Architecture,InstanceLifecycle,HibernationOptions.Configured,SecurityGroups[0].GroupName,SecurityGroups[0].GroupId]'     --output text
+```
