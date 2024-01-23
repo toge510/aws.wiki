@@ -133,3 +133,116 @@ except Exception as e:
     print(e)
 
 ```
+
+```
+curl -X GET "https://api.ap1.datadoghq.com/api/v2/roles" -H "Accept: application/json" -H "DD-API-KEY: f895ce" -H "DD-APPLICATION-KEY: 01ab199" | jq
+```
+
+```
+# curl -X GET "https://api.ap1.datadoghq.com/api/v1/synthetics/tests" \
+# -H "Accept: application/json" \
+# -H "DD-API-KEY: f895ce6ead92e446ac33dd57ed330c5d" \
+# -H "DD-APPLICATION-KEY: 01ab199788d3c2d7ce171088c332cb7daad68480"
+
+curl -X POST "https://ap1.datadoghq.com/api/v1/synthetics/tests/api" \
+-H "Accept: application/json" \
+-H "Content-Type: application/json" \
+-H "DD-API-KEY: f89" \
+-H "DD-APPLICATION-KEY: 01ab199" \
+-d @- << EOF
+{
+    "tags": [
+        "env:toge510.com"
+    ],
+    "locations": [
+        "aws:ap-northeast-1"
+    ],
+    "message": "@webhook-test @slack-test{{#is_alert}}The SSL certification will expire in 10 days.{{/is_alert}}",
+    "name": "test toge510.com",
+    "type": "api",
+    "subtype": "ssl",
+    "config": {
+        "request": {
+            "host": "toge510.com",
+            "port": 443
+        },
+        "assertions": [
+            {
+                "operator": "isInMoreThan",
+                "type": "certificate",
+                "target": 10
+            },
+            {
+                "operator": "moreThanOrEqual",
+                "type": "tlsVersion",
+                "target": "1.3"
+            },
+            {
+                "operator": "lessThan",
+                "type": "responseTime",
+                "target": 1000
+            }
+        ]
+    },
+    "options": {
+        "monitor_name": "[SSL TEST] https://toge510.com",
+        "monitor_priority": 2,
+        "monitor_options": {
+            "notify_audit": false,
+            "locked": false,
+            "include_tags": true,
+            "new_host_delay": 300,
+            "notify_no_data": false,
+            "renotify_interval": 1440
+        },
+        "tick_every": 86400,
+        "min_failure_duration": 0,
+        "min_location_failed": 1,
+        "scheduling": {
+            "timeframes": [
+                {
+                    "day": 1,
+                    "from": "10:00",
+                    "to": "10:10"
+                },
+                {
+                    "day": 2,
+                    "from": "10:00",
+                    "to": "10:10"
+                },
+                {
+                    "day": 3,
+                    "from": "10:00",
+                    "to": "10:10"
+                },
+                {
+                    "day": 4,
+                    "from": "10:00",
+                    "to": "10:10"
+                },
+                {
+                    "day": 5,
+                    "from": "10:00",
+                    "to": "10:10"
+                },
+                {
+                    "day": 6,
+                    "from": "10:00",
+                    "to": "10:10"
+                },
+                {
+                    "day": 7,
+                    "from": "10:00",
+                    "to": "10:10"
+                }
+            ],
+            "timezone": "Asia/Tokyo"
+        },
+        "restricted_roles": [
+            "f4a032c",
+            "f4d2876"
+        ]
+    }
+}
+EOF
+```
