@@ -51,4 +51,5 @@ https://docs.aws.amazon.com/ja_jp/AmazonECS/latest/developerguide/create-task-de
 
 ![image](https://github.com/toge510/aws/assets/38236031/12f2d99c-529e-4c99-878b-68906ec79e50)
 
+![image](https://github.com/toge510/aws/assets/38236031/1f18e1ce-b000-4650-9594-107b98cc490a)
 
