@@ -4,7 +4,3 @@
 * https://github.com/vastevenson/php-app-okta-authn-demo/blob/main/index.php
 
 
-* $client_id = '0oafluy2dp8jcJjjy5d7';
-* $client_secret = 'htRVRRVuPecDA_aEP2le36C8i3yHMfWQomjrcc0ix9kUosmm_r_yw-QKDJtBFP5_';
-* $redirect_uri = 'http://localhost:80/';
-* $oktaOrg = 'dev-70844395.okta.com'; # copy this from the okta developer account profile
