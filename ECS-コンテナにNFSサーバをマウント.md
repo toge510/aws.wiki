@@ -3,13 +3,13 @@
 * ami: amzn2-ami-kernel-5.10-hvm-2.0.20240329.0-x86_64-gp2
 * instance type: t2.micro
 * private ip: 10.0.0.25
-* user-data
-  ```
-  #!/bin/bash
-  echo ECS_CLUSTER=nginx-test >> /etc/ecs/ecs.config
-  ```
 
-t2.micro
+commands
+
+```
+mkdir /share
+chmod 755 /share
+```
 
 ```
 yum install nfs-utils -y
@@ -23,7 +23,110 @@ systemctl start nfs
 ```
 
 参考： 
+* https://qiita.com/ashley123/items/60fe38e5662f89147fc6
+
+## ECS on EC2を準備
+
+### ECS cluster
+
+* nginx-test
+
+### EC2準備
+
+* ami: al2023-ami-ecs-hvm-2023.0.20240328-kernel-6.1-x86_64
+* instance type: t2.small
+* private ip: 10.0.0.234
+* user-data
+  ```
+  #!/bin/bash
+  echo ECS_CLUSTER=nginx-test >> /etc/ecs/ecs.config
+  ```
+
+ECS clusterのコンテナインスタンスに登録される。
+
+![image](https://github.com/toge510/aws/assets/38236031/c2ed8569-4bde-485b-af87-e58897c05028)
+
+参考： 
 * https://docs.aws.amazon.com/ja_jp/AmazonECS/latest/developerguide/launch_container_instance.html
 * https://dev.classmethod.jp/articles/amazon-ecs-optimized-linux-2022-ami-available-preview/
 
-## ECS on EC2を準備
+### ECS 
+
+Dockerfile, docker image push
+
+```
+FROM nginx:1.25.4
+RUN mkdir -p /home/work/mnt/
+```
+
+Task Definition
+
+```
+{
+    "family": "nginx-task-definition",
+    "containerDefinitions": [
+        {
+            "name": "nginx",
+            "image": "624838222411.dkr.ecr.ap-northeast-1.amazonaws.com/test",
+            "cpu": 0,
+            "portMappings": [
+                {
+                    "name": "nginx-80-tcp",
+                    "containerPort": 80,
+                    "hostPort": 80,
+                    "protocol": "tcp",
+                    "appProtocol": "http"
+                }
+            ],
+            "essential": true,
+            "environment": [],
+            "mountPoints": [
+                {
+                    "sourceVolume": "NFS",
+                    "containerPath": "/home/work/mnt/"
+                }
+            ],
+            "volumesFrom": [],
+            "logConfiguration": {
+                "logDriver": "awslogs",
+                "options": {
+                    "awslogs-create-group": "true",
+                    "awslogs-group": "/ecs/nginx-task-definition",
+                    "awslogs-region": "ap-northeast-1",
+                    "awslogs-stream-prefix": "ecs"
+                }
+            },
+            "systemControls": []
+        }
+    ],
+    "executionRoleArn": "arn:aws:iam::624838222411:role/ecsTaskExecutionRole",
+    "networkMode": "awsvpc",
+    "volumes": [
+        {
+            "name": "NFS",
+            "dockerVolumeConfiguration": {
+                "scope": "task",
+                "driver": "local",
+                "driverOpts": {
+                    "device": "10.0.0.25:/share",
+                    "o": "addr=10.0.0.25,nfsvers=4",
+                    "type": "nfs"
+                }
+            }
+        }
+    ],
+    "requiresCompatibilities": [
+        "EC2"
+    ],
+    "cpu": "256",
+    "memory": "512",
+    "runtimePlatform": {
+        "cpuArchitecture": "X86_64",
+        "operatingSystemFamily": "LINUX"
+    }
+}
+```
+
+ECS service 
+
+
