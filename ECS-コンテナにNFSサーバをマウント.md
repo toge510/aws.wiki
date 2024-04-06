@@ -129,6 +129,10 @@ Task Definition
 
 https://docs.aws.amazon.com/ja_jp/AmazonECS/latest/developerguide/docker-volume-examples.html
 
+nfsvers=4がないと、以下エラーが発生した。
+
+![Screenshot 2024-04-07 at 0 24 10](https://github.com/toge510/aws/assets/38236031/06d068f2-ccf1-4042-8386-b32862f1f48a)
+
 ECS service 
 
 
