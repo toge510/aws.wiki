@@ -53,6 +53,8 @@ ECS clusterのコンテナインスタンスに登録される。
 * https://docs.aws.amazon.com/ja_jp/AmazonECS/latest/developerguide/launch_container_instance.html
 * https://dev.classmethod.jp/articles/amazon-ecs-optimized-linux-2022-ami-available-preview/
 
+mount -t nfs 10.0.0.25:/share /test でテスト
+
 ### ECS 
 
 Dockerfile, docker image push
