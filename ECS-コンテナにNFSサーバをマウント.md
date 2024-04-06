@@ -3,6 +3,9 @@
 * ami: amzn2-ami-kernel-5.10-hvm-2.0.20240329.0-x86_64-gp2
 * instance type: t2.micro
 * private ip: 10.0.0.25
+* SG  
+  ![image](https://github.com/toge510/aws/assets/38236031/5ebac320-57b8-4594-8af1-70460cb0f691)
+  * https://docs.aws.amazon.com/ja_jp/efs/latest/ug/accessing-fs-create-security-groups.html
 
 commands
 
