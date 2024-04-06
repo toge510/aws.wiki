@@ -141,3 +141,10 @@ nfsvers=4がないと、以下エラーが発生した。
 ECS service 
 
 
+## マウント状況
+
+mount
+
+```
+10.0.0.25:/share on /var/lib/docker/volumes/ecs-nginx-task-definition-9-NFS-82e6fedcb8fccaa3f401/_data type nfs4 (rw,relatime,vers=4.0,rsize=131072,wsize=131072,namlen=255,hard,proto=tcp,timeo=600,retrans=2,sec=sys,clientaddr=10.0.0.234,local_lock=none,addr=10.0.0.25)
+```
