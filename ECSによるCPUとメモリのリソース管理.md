@@ -41,3 +41,11 @@ ECS が提供する以下のような容量の制限と予約の仕組み
 https://tech.classi.jp/entry/2022/05/24/120000
 
 https://sreake.com/blog/datadog-agent/
+
+https://nopipi.hatenablog.com/entry/2020/12/13/223713
+
+https://dev.classmethod.jp/articles/tsnote-why-do-the-cpu-utilization-metrics-in-ecs-appear-lower-than-they-actually-are/
+
+https://qiita.com/Tossy_tossy/items/c1017f747e2d2bb2b5b5
+
+https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/monitoring/Best_Practice_Recommended_Alarms_AWS_Services.html#ECS
