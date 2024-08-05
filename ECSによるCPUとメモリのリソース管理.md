@@ -53,3 +53,5 @@ https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/monitoring/Best_Practi
 https://fintan.jp/page/6185/
 
 https://qiita.com/ldr/items/da9bff1ede29143c4c74
+
+https://zenn.dev/krabben16/articles/send-fargate-container-metrics-to-dd-with-cdk-ts
