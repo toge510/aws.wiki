@@ -39,3 +39,5 @@ ECS が提供する以下のような容量の制限と予約の仕組み
 * Fargateでは、タスクサイズを定義する必要がある。
 
 https://tech.classi.jp/entry/2022/05/24/120000
+
+https://sreake.com/blog/datadog-agent/
