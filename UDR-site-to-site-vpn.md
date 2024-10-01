@@ -18,7 +18,7 @@
 
 ## UDR setting
 
-![image](https://github.com/user-attachments/assets/d02bc210-e121-429b-beae-3eba8ab09928)
+![Screenshot 2024-10-01 at 23 20 40](https://github.com/user-attachments/assets/7a8a71df-021f-4af4-b676-d290ab947a62)
 
 ![image](https://github.com/user-attachments/assets/6c602c9a-f6a5-485c-a8ad-6bbe0b34aa7f)
 
